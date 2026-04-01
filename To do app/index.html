@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Tâches Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 Mes tâches</h1>
+
+    <form id="taskForm" class="formulaire">
+        <div class="input-group">
+            <label for="taskName">Nom de la tâche :</label>
+            <input type="text" id="taskName" required placeholder="Ex: Finir le niveau 1">
+        </div>
+        
+        <div class="row">
+            <div class="input-group">
+                <label for="taskTime">Heure :</label>
+                <input type="time" id="taskTime">
+            </div>
+            <div class="input-group">
+                <label for="taskDate">Date :</label>
+                <input type="date" id="taskDate">
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="taskStatus">Priorité :</label>
+            <select id="taskStatus">
+                <option value="Normal">Normal</option>
+                <option value="Important">Important 🔥</option>
+            </select>
+        </div>
+
+        <button type="submit" class="bouton-ajouter">Ajouter à la liste</button>
+    </form>
+
+    <ul id="taskList" class="liste_taches"></ul>
+
+    <section class="statistiques">
+        <div class="stat-item">Total : <span class="total_taches">0</span></div>
+        <div class="stat-item">Terminées : <span class="tache_termine">0</span></div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
